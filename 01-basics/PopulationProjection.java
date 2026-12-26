@@ -1,14 +1,17 @@
+import java.util.Scanner;
 public class PopulationProjection{
 	public static void main (String[] args){
-		int population = 1000000;
-		int hours = 365*24;
-		int min = hours*60;
-		int birth= min/5;
-		int death = min/20;
-		int imm = hours/45;
-		int change = birth + imm - death;
-		System.out.println("pop. in next year is " + (population + change));
-		System.out.println("pop. in next 2 years is " + (population + 2*change));
+		Scanner input = new Scanner(System.in);
+		int years=input.nextInt();
+		int days=years*365;
+		int hours=days*24;
+		int min=hours*60;
+		int sec=min*60;
+		int birth =sec/7;
+		int death = sec/13;
+		int imm=sec /45;
+		System.out.println("pop. is "+(312032486+birth+imm-death));
+
 
 	}
 }
